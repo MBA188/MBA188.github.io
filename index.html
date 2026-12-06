@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Muhammad Bilal Atta | Portfolio</title>
+    <meta name="description" content="Software engineering student focused on backend development. C++, Python, JavaScript.">
+    <style>
+        :root
+        {
+            --bg:#0d1117;
+            --surface:#161b22;
+            --border:#262d36;
+            --text:#e6edf3;
+            --muted:#8b949e;
+            --accent:#58a6ff;
+        }
+        @media (prefers-color-scheme:light)
+        {
+            :root
+            {
+                --bg:#ffffff;
+                --surface:#f6f8fa;
+                --border:#d8dee4;
+                --text:#1f2328;
+                --muted:#59636e;
+                --accent:#0969da;
+            }
+        }
+        *
+        {
+            box-sizing:border-box;
+            margin:0;
+            padding:0;
+        }
+        html
+        {
+            scroll-behavior:smooth;
+        }
+        body
+        {
+            background:var(--bg);
+            color:var(--text);
+            font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+            line-height:1.6;
+        }
+        a
+        {
+            color:var(--accent);
+            text-decoration:none;
+        }
+        a:hover
+        {
+            text-decoration:underline;
+        }
+        .wrap
+        {
+            max-width:880px;
+            margin:0 auto;
+            padding:0 24px;
+        }
+        nav
+        {
+            position:sticky;
+            top:0;
+            background:var(--bg);
+            border-bottom:1px solid var(--border);
+            z-index:10;
+        }
+        nav .wrap
+        {
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            height:56px;
+        }
+        nav .brand
+        {
+            font-weight:700;
+            color:var(--text);
+        }
+        nav ul
+        {
+            display:flex;
+            gap:20px;
+            list-style:none;
+        }
+        nav ul a
+        {
+            color:var(--muted);
+            font-size:0.95rem;
+        }
+        nav ul a:hover
+        {
+            color:var(--text);
+            text-decoration:none;
+        }
+        header.hero
+        {
+            padding:96px 0 72px;
+        }
+        .hero .tag
+        {
+            color:var(--accent);
+            font-family:ui-monospace,Consolas,monospace;
+            font-size:0.9rem;
+            margin-bottom:12px;
+        }
+        .hero h1
+        {
+            font-size:clamp(2.2rem,6vw,3.4rem);
+            line-height:1.15;
+            margin-bottom:16px;
+        }
+        .hero p
+        {
+            color:var(--muted);
+            max-width:560px;
+            font-size:1.1rem;
+        }
+        .btns
+        {
+            display:flex;
+            flex-wrap:wrap;
+            gap:12px;
+            margin-top:28px;
+        }
+        .btn
+        {
+            display:inline-block;
+            padding:10px 20px;
+            border-radius:8px;
+            border:1px solid var(--border);
+            color:var(--text);
+            font-weight:600;
+        }
+        .btn.primary
+        {
+            background:var(--accent);
+            border-color:var(--accent);
+            color:#fff;
+        }
+        .btn:hover
+        {
+            text-decoration:none;
+            opacity:0.85;
+        }
+        section
+        {
+            padding:56px 0;
+            border-top:1px solid var(--border);
+        }
+        section h2
+        {
+            font-size:1.6rem;
+            margin-bottom:24px;
+        }
+        .grid
+        {
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:16px;
+        }
+        .card
+        {
+            background:var(--surface);
+            border:1px solid var(--border);
+            border-radius:12px;
+            padding:20px;
+            display:flex;
+            flex-direction:column;
+        }
+        .card h3
+        {
+            font-size:1.1rem;
+            margin-bottom:8px;
+        }
+        .card p
+        {
+            color:var(--muted);
+            font-size:0.95rem;
+            flex:1;
+        }
+        .chips
+        {
+            display:flex;
+            flex-wrap:wrap;
+            gap:8px;
+            margin:16px 0;
+        }
+        .chip
+        {
+            background:var(--bg);
+            border:1px solid var(--border);
+            border-radius:999px;
+            padding:2px 12px;
+            font-size:0.82rem;
+            font-family:ui-monospace,Consolas,monospace;
+        }
+        .skills
+        {
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+        }
+        .skills .chip
+        {
+            font-size:0.95rem;
+            padding:6px 16px;
+        }
+        .about p
+        {
+            color:var(--muted);
+            max-width:640px;
+        }
+        footer
+        {
+            border-top:1px solid var(--border);
+            padding:28px 0;
+            color:var(--muted);
+            font-size:0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="wrap">
+            <a class="brand" href="#top">MBA</a>
+            <ul>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="top">
+        <div class="wrap">
+            <p class="tag">Hi, I'm</p>
+            <h1>Muhammad Bilal Atta</h1>
+            <p>Software engineering student building things in C++ and Python, with a growing focus on backend development.</p>
+            <div class="btns">
+                <a class="btn primary" href="#projects">View projects</a>
+                <a class="btn" href="https://github.com/MBA188" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn" href="https://www.linkedin.com/in/muhammad-bilal-atta/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="projects">
+            <div class="wrap">
+                <h2>Projects</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>2-Player Snake Game</h3>
+                        <p>A console-based snake game where two players compete on the same screen.</p>
+                        <div class="chips"><span class="chip">C++</span><span class="chip">Console</span></div>
+                        <a href="https://github.com/MBA188/2-Player-Snake-Game" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+                    </article>
+                    <article class="card">
+                        <h3>Menu Calculator</h3>
+                        <p>A calculator with a menu-driven interface that supports chain calculations.</p>
+                        <div class="chips"><span class="chip">C++</span><span class="chip">Console</span></div>
+                        <a href="https://github.com/MBA188/Calculator-with-menu-chain-calculations" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+                    </article>
+                    <article class="card">
+                        <h3>Vowel Checker</h3>
+                        <p>A basic program that checks whether a given character is a vowel.</p>
+                        <div class="chips"><span class="chip">C++</span></div>
+                        <a href="https://github.com/MBA188/Vowel-checker" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="wrap">
+                <h2>Skills</h2>
+                <div class="skills">
+                    <span class="chip">C++</span>
+                    <span class="chip">Python</span>
+                    <span class="chip">JavaScript</span>
+                    <span class="chip">HTML</span>
+                    <span class="chip">CSS</span>
+                    <span class="chip">Backend Development</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="wrap">
+                <h2>About</h2>
+                <p>I'm a computer science student who enjoys understanding how things work under the hood. I started with C++ console projects and I'm now building toward backend development.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="wrap">
+                <h2>Contact</h2>
+                <div class="btns">
+                    <a class="btn" href="https://www.linkedin.com/in/muhammad-bilal-atta/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="btn" href="https://github.com/MBA188" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">&copy; Muhammad Bilal Atta</div>
+    </footer>
+</body>
+</html>
